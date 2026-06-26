@@ -1,0 +1,45 @@
+{
+  "brands": [
+    {
+      "id": 1,
+      "name": "TiagoTec",
+      "country": "Brasil"
+    },
+    {
+      "id": 3,
+      "name": "VisioTech",
+      "country": "China"
+    },
+    {
+      "name": "Dell",
+      "country": "EUA",
+      "id": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 3,
+      "name": "Notebook Gamer",
+      "category": "Computador",
+      "brandId": 3,
+      "price": 7999.9,
+      "stock": 3
+    },
+    {
+      "id": 5,
+      "name": "Tablet 10\"",
+      "category": "Tablet",
+      "brandId": 1,
+      "price": 1599,
+      "stock": 20
+    },
+    {
+      "name": "Iphone 17",
+      "category": "Celular",
+      "brandId": 1,
+      "price": 8900,
+      "stock": 5,
+      "id": 6
+    }
+  ]
+}
